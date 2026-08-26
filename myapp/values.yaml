@@ -1,0 +1,18 @@
+# Версия приложения и образ nginx
+appVersion: "1.0"
+image:
+  repository: nginx
+  tag: "1.25"
+  pullPolicy: IfNotPresent
+
+# Количество реплик
+replicaCount: 1
+
+# Сервис
+service:
+  type: ClusterIP
+  port: 80
+
+# Ingress (опционально)
+ingress:
+  enabled: false
